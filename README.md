@@ -1,5 +1,13 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12,20,28&height=210&section=header&text=Maxx%20Store%20Bot&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=zero-fee%20UPI%20store%20%C2%B7%20QR%20%C2%B7%20instant%20verification%20%C2%B7%20auto-delivery&descAlignY=60&descAlign=50&animation=twinkling" width="100%" alt="Maxx Store Bot banner" />
+
+<a href="https://github.com/sumaldevservices-alt/maxx-store-bot">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Dynamic+UPI+QR+for+every+order;12-digit+UTR+verification+in+seconds;Atomic+anti-replay+in+SQLite+WAL;Auto-stock+delivery+the+moment+it+passes" alt="Typing SVG" />
+</a>
+
+<br/>
+
 # 🛍️ Maxx Store — Automated UPI Telegram Store Bot
 
 ### **Zero-Fee Automated Digital Product Sales Engine with Real-Time UPI Verification**
